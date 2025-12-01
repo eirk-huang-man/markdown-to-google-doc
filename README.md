@@ -1,4 +1,4 @@
-## Github Link: 
+## Github Link: https://github.com/eirk-huang-man/markdown-to-google-doc
 
 ## Setup
 
@@ -75,4 +75,5 @@ google-auth-oauthlib
 4. **Run conversion**: Execute the final cell to convert your markdown to a Google Doc
 
 5. **Access your document**: The script will print a link to your newly created Google Doc
+
 
